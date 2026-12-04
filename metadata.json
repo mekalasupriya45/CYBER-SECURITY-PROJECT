@@ -1,0 +1,6 @@
+{
+  "name": "Marwadi University Rajkot — AI Campus Assistant",
+  "description": "Cloud-ready AI campus advisor and university showcase portal for Marwadi University, Rajkot powered by server-side Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
